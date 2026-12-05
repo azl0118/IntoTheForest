@@ -87,7 +87,7 @@ Through interactive storytelling and multiple endings, the project demonstrates 
 - Development and design: Adam Lee
 - UI assets: Kenney UI Pack - Adventure and Fantasy UI Borders
 - Music: Maxstack - Gothic Horror Music: Whispers of Macabre
-- Development and narrative assistance: OpenAI ChatGPT
+- Development assistance: OpenAI ChatGPT
 
 Additional artwork references and source acknowledgments are included in the in-game credits.
 
