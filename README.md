@@ -11,6 +11,31 @@ Into the Forest is a 2D interactive narrative game developed using Unity and C#.
 
 Players assume the role of Goodman Brown as he journeys through a mysterious forest, encounters familiar figures, and makes decisions that challenge his trust in others. The player's choices determine whether Brown becomes consumed by suspicion or refuses to let uncertainty destroy his relationships.
 
+
+
+## Screenshots
+
+### Main Menu
+
+![Main Menu](Screenshots/main-menu.png)
+
+### Gameplay
+
+| Leaving Salem | The Mysterious Traveler |
+| --- | --- |
+| ![Leaving Salem](Screenshots/leaving-salem.png) | ![Traveler](Screenshots/traveler.png) |
+
+### The Gathering
+
+![The Gathering](Screenshots/gathering.png)
+
+### Endings (Spoilers)
+
+| Good Ending | Bad Ending |
+| --- | --- |
+| ![Good Ending](Screenshots/good-ending.png) | ![Bad Ending](Screenshots/bad-ending.png) |
+
+
 ## Gameplay
 
 The game features a choice-driven narrative that explores themes of trust, morality, religious faith, suspicion, and isolation.
